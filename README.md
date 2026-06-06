@@ -1,3 +1,6 @@
+https://orcid.org/my-orcid?orcid=0009-0004-1872-1153
+https://doi.org/10.5281/zenodo.20567636
+--------------
 # Drone War Distributed GRA / Распределённая дроновая война на основе GRA в тестовых исследовательских целях созданная 
 
 [English](#english) | [Русский](#русский)
