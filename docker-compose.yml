@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  simulator:
+    build: .
+    command: python -c "print('GRA Drone War Simulator ready'); import time; time.sleep(3600)"
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+    environment:
+      - PYTHONUNBUFFERED=1
+    # In real deployment, would include MQTT broker, Redis, etc.
+
+  test:
+    build: .
+    command: pytest tests/ -v --tb=short
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
